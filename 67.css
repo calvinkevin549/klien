@@ -1,0 +1,10 @@
+p {
+border: 5px solid #cccccc;
+padding: 20px;
+width: 1100px;
+text-align: center;
+border-radius: 10px;
+-moz-border-radius: 11px;
+-webkit-border-radius: 10px;}
+ol {
+list-style-type: lower-roman;}
